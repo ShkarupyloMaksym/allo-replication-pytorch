@@ -1,0 +1,72 @@
+{
+ "V_allo": {
+  "seconds": 7788,
+  "where": "RTX 4050 Laptop",
+  "resumed": false
+ },
+ "V_ggdo": {
+  "seconds": 7783,
+  "where": "RTX 4050 Laptop",
+  "resumed": false
+ },
+ "V_allo_fix": {
+  "seconds": 7789,
+  "where": "RTX 4050 Laptop",
+  "resumed": false
+ },
+ "V_ggdo_perm": {
+  "seconds": 7680,
+  "where": "RTX 4050 Laptop",
+  "resumed": false
+ },
+ "R_allo": {
+  "seconds": 14561,
+  "where": "RTX 4050 Laptop",
+  "resumed": true
+ },
+ "R_ggdo": {
+  "seconds": 6108,
+  "where": "RTX 4050 Laptop",
+  "resumed": false
+ },
+ "V_ggdo_fix": {
+  "seconds": 7781,
+  "where": "RTX 4050 Laptop",
+  "resumed": false
+ },
+ "E_allo_b": {
+  "seconds": 2937,
+  "where": "Kaggle T4",
+  "resumed": false
+ },
+ "E_allo_a": {
+  "seconds": 3212,
+  "where": "Kaggle T4",
+  "resumed": false
+ },
+ "E_ggdo_b": {
+  "seconds": 2916,
+  "where": "Kaggle T4",
+  "resumed": false
+ },
+ "E_ggdo_a": {
+  "seconds": 3230,
+  "where": "Kaggle T4",
+  "resumed": false
+ },
+ "R_perm_ggdo": {
+  "seconds": 7758,
+  "where": "Kaggle T4",
+  "resumed": false
+ },
+ "R_perm_allo": {
+  "seconds": 8118,
+  "where": "Kaggle T4",
+  "resumed": false
+ },
+ "A_noduals": {
+  "seconds": 1827,
+  "where": "Kaggle T4",
+  "resumed": false
+ }
+}

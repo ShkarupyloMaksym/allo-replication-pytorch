@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+runs/
+third_party/*/
+!third_party/patches/
+*.pt

@@ -1,0 +1,10 @@
+# Runtime dependencies of the ALLO replication (project/allo, project/analysis, project/demo).
+# Versions are those of the local runs (uv, Python 3.12; full lock: uv.lock / `uv export`).
+# The Kaggle runs (R_perm_*, E_*, A_noduals) used Kaggle's preinstalled torch 2.11 on T4 GPUs.
+torch==2.15.0
+numpy==2.5.3
+scipy==1.18.1
+tensorboard==2.21.0   # optional: train.py falls back to no logging without it
+plotly==7.1.0         # figures in project/analysis/analyze.py
+kaleido==1.4.0        # plotly -> PDF export
+pillow==13.0.0        # demo GIF / video frames

@@ -1,0 +1,54 @@
+{
+ "GridRoom-4": {
+  "primitives": {
+   "mean_visited": 84.065,
+   "sd": 14.583351663065772,
+   "n_states": 104,
+   "frac_visited": 0.8083173076923077
+  },
+  "oracle": {
+   "mean_visited": 92.57,
+   "sd": 2.438201000861704,
+   "n_states": 104,
+   "frac_visited": 0.8900961538461538
+  },
+  "allo": {
+   "mean_visited": 91.84,
+   "sd": 3.2599904429986,
+   "n_states": 104,
+   "frac_visited": 0.8830769230769231
+  },
+  "ggdo": {
+   "mean_visited": 94.05,
+   "sd": 2.365476143810094,
+   "n_states": 104,
+   "frac_visited": 0.9043269230769231
+  }
+ },
+ "GridRoom-16": {
+  "primitives": {
+   "mean_visited": 73.72,
+   "sd": 22.659631384300184,
+   "n_states": 271,
+   "frac_visited": 0.27202952029520294
+  },
+  "oracle": {
+   "mean_visited": 165.97,
+   "sd": 4.3432035510009355,
+   "n_states": 271,
+   "frac_visited": 0.6124354243542436
+  },
+  "allo": {
+   "mean_visited": 166.015,
+   "sd": 5.0469927361144435,
+   "n_states": 271,
+   "frac_visited": 0.6126014760147601
+  },
+  "ggdo": {
+   "mean_visited": 173.585,
+   "sd": 6.306475494745789,
+   "n_states": 271,
+   "frac_visited": 0.6405350553505536
+  }
+ }
+}

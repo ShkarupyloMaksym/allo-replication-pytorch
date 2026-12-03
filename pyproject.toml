@@ -1,0 +1,34 @@
+[project]
+name = "rl-course"
+version = "0.1.0"
+description = "Reinforcement Learning: lab preparation and the replication mini-project"
+authors = [
+    { name = "Maksym Shkarupylo" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+    "nbformat>=5.10",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.14",
+    "plotly>=5.24",
+    "kaleido>=0.2.1",
+    "requests>=2.32",
+    "torch>=2.15.0",
+    "tensorboard>=2.21.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+# third_party/ holds upstream repos with their own test_*.py scripts (and their own envs) -- never collect them.
+testpaths = ["tests"]
+pythonpath = ["."]  # so tests import snippets/ and utils/ from the repo root
