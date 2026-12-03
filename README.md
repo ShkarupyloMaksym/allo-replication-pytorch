@@ -39,6 +39,11 @@ TensorBoard logs are written to `runs/<name>/tb/` (`uv run tensorboard --logdir 
 - `project/kaggle/`, `project/scripts/` — how the runs were executed.
 - `third_party/` — the upstream commit and our patch to it (the upstream code itself is not copied here).
 
+## Licence
+
+MIT (`LICENSE`). The gridworld layouts in `project/allo/layouts/` come from the authors' repository, also MIT
+(`project/allo/layouts/LICENSE-upstream`).
+
 ## AI use
 
 Claude (Anthropic) assisted with the port, the pipeline, reviews and drafting; see the report's Acknowledgments.
